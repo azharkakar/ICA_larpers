@@ -4,7 +4,7 @@
 - **Team ID:* ICA Larpers
 - **Project title:** ['Mapping the Invisible; A Computational Analysis of Disability Distribution 
 and Its Socioeconomic Drivers Across Pakistan']
-- **Team members:** Ayla Pirzada; Ayesha Siddiqui; Azhar Khan Kakar; Yusra Usman Allahwala
+- **Team members:** Ayla Pirzada (Team Lead); Ayesha Siddiqui (Spokesperson); Azhar Khan Kakar; Yusra Usman Allahwala
 - **Course:** Introduction to Computer Applications 
 - **Status:** Completed
 
